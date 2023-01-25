@@ -3,6 +3,8 @@ from telegram import ReplyKeyboardMarkup,Bot
 import json
 import os
 
+import utils.transport
+import utils.session
 config = json.load(open('config.json','r'))
 
 TOKEN = config['token']
